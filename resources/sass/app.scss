@@ -1,0 +1,163 @@
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+:root {
+    --rj-primary: #101D6B;        /* Biru Utama (Deep Navy Blue) */
+    --rj-secondary: #0E4D92;      /* Biru Sekunder (Royal Sapphire Blue) */
+    --rj-primary-light: #e8eff7;  /* Biru Muda Lembut untuk Badge & Aksen */
+    --rj-white: #FFFFFF;          /* Putih Murni */
+    --rj-dark: #0f172a;
+    --rj-muted: #475569;
+    --rj-bg: #f4f7fb;
+}
+
+body {
+    background-color: var(--rj-bg);
+    color: var(--rj-dark);
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Warna Utilitas RuangJuara */
+.bg-rj-primary {
+    background-color: var(--rj-primary) !important;
+}
+
+.bg-rj-secondary {
+    background-color: var(--rj-secondary) !important;
+}
+
+.text-rj-primary {
+    color: var(--rj-primary) !important;
+}
+
+.text-rj-secondary {
+    color: var(--rj-secondary) !important;
+}
+
+.bg-rj-primary-light {
+    background-color: var(--rj-primary-light) !important;
+}
+
+/* Tombol Utama (#101D6B -> hover #0E4D92) */
+.btn-rj-primary {
+    background-color: var(--rj-primary);
+    border-color: var(--rj-primary);
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-rj-primary:hover,
+.btn-rj-primary:focus {
+    background-color: var(--rj-secondary);
+    border-color: var(--rj-secondary);
+    color: #FFFFFF;
+}
+
+/* Tombol Sekunder (#0E4D92 -> hover #101D6B) */
+.btn-rj-secondary {
+    background-color: var(--rj-secondary);
+    border-color: var(--rj-secondary);
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-rj-secondary:hover,
+.btn-rj-secondary:focus {
+    background-color: var(--rj-primary);
+    border-color: var(--rj-primary);
+    color: #FFFFFF;
+}
+
+/* Tombol Outline Biru */
+.btn-outline-rj-primary {
+    border-color: var(--rj-primary);
+    color: var(--rj-primary);
+    background-color: #FFFFFF;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-rj-primary:hover {
+    background-color: var(--rj-primary);
+    border-color: var(--rj-primary);
+    color: #FFFFFF;
+}
+
+/* Hero Section Gradasi Biru #101D6B ke #0E4D92 */
+.hero-rj {
+    background: linear-gradient(135deg, #101D6B 0%, #0E4D92 100%);
+    color: #FFFFFF;
+}
+
+/* Card Kegiatan */
+.event-card {
+    border: 1px solid #dbe4f0;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background: #FFFFFF;
+}
+
+.event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(16, 29, 107, 0.18);
+    border-color: var(--rj-secondary);
+}
+
+.event-card-img-wrapper {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #e8eff7;
+}
+
+.event-card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Pagination Override ke Tema Biru */
+.pagination .page-item.active .page-link {
+    background-color: var(--rj-primary);
+    border-color: var(--rj-primary);
+    color: #FFFFFF;
+}
+
+.pagination .page-link {
+    color: var(--rj-primary);
+}
+
+/* Timeline Vertical */
+.timeline-item {
+    position: relative;
+    padding-left: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-left: 2px solid var(--rj-primary-light);
+}
+
+.timeline-item:last-child {
+    border-left-color: transparent;
+    padding-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -7px;
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--rj-secondary);
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 0 0 2px var(--rj-primary);
+}
